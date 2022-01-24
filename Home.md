@@ -1,3 +1,5 @@
 Welcome to the M3 wiki!
 
-Hola mundo
+Hallo welt!
+
+Ich bin ein Roboter
