@@ -1,3 +1,33 @@
 Hallo welt!
 
 Ich bin ein Roboter
+
+
+Exercici:
+var Max = 10;
+var par= 0, imp = 0;
+var texto = "a";
+for (var count=0; count<Max; count++) {
+  if (count%2 === 0)
+  par++;
+  else
+  imp++;
+}
+  console.log(par + " parells");
+  console.log(imp + " imparells");
+
+Exercici:
+var Max = 18;
+var texto = "a";
+for (var count=0; count<Max; count++) {
+  console.log(texto);
+  texto = texto + "a";
+}
+
+Exercici: fer l'exercici anterior al revés amb el commandament:
+
+                         texto.slice(0,1);
+
+Exercici: ajuntar els dos exercicis anteriors.
+
+Exercici: fer contador que conti al reves i treure ho per consola
