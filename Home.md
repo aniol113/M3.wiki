@@ -1,7 +1,4 @@
-Hallo welt!
-
-Ich bin ein Roboter
-
+### M3: Desenvolupament de programari basat en tecnologies orientades a components
 
 Exercici:
 var Max = 10;
