@@ -1,4 +1,4 @@
-### M3: Desenvolupament de programari basat en tecnologies orientades a components
+# M3: Desenvolupament de programari basat en tecnologies orientades a components
 
 Exercici:
 var Max = 10;
