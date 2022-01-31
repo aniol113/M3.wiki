@@ -47,6 +47,14 @@ Exercici: fer contador que conti al reves i treure ho per consola
 process.stdin.resume();
 process.stdin.setEncoding('utf8');
 // Your code here!
-let frutas = ['taronja', 'patata','platan'];
-console.log(frutas[1]);
-console.log(frutas);
+let frutas = ['a', 'b','c'];
+frutas.push('d');
+
+console.log(frutas[3]);
+
+console.log(frutas.length);
+
+for (let i=0 ; i<frutas.length ; i++){
+    console.log(frutas[i]);
+}
+
