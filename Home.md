@@ -4,7 +4,7 @@
 La paraula reservada per variables es 'let' o 'var'.
 
 
-Exercici:
+#### Exercici:
 var Max = 10;
 var par= 0, imp = 0;
 var texto = "a";
@@ -17,7 +17,7 @@ for (var count=0; count<Max; count++) {
   console.log(par + " parells");
   console.log(imp + " imparells");
 
-Exercici:
+#### Exercici:
 var Max = 18;
 var texto = "a";
 for (var count=0; count<Max; count++) {
@@ -25,11 +25,11 @@ for (var count=0; count<Max; count++) {
   texto = texto + "a";
 }
 
-Exercici: fer l'exercici anterior al revés amb el commandament:
+#### Exercici: fer l'exercici anterior al revés amb el commandament:
 
                          texto.slice(0,1);
 
-Exercici: ajuntar els dos exercicis anteriors.
+#### Exercici: ajuntar els dos exercicis anteriors.
 var Max = 10;
 var texto = "aaaaaaaaaaaaaaaa";
 for (var count=0; count<Max; count++) {
@@ -41,9 +41,9 @@ for (var count=0; count<Max; count++) {
   texto = texto + "a";
 }
 
-Exercici: fer contador que conti al reves i treure ho per consola
+#### Exercici: fer contador que conti al reves i treure ho per consola
 
-###Arrays
+### Arrays
 process.stdin.resume();
 process.stdin.setEncoding('utf8');
 // Your code here!
