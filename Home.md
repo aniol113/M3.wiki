@@ -26,5 +26,15 @@ Exercici: fer l'exercici anterior al revés amb el commandament:
                          texto.slice(0,1);
 
 Exercici: ajuntar els dos exercicis anteriors.
+var Max = 10;
+var texto = "aaaaaaaaaaaaaaaa";
+for (var count=0; count<Max; count++) {
+  console.log(texto);
+  texto=texto.slice(0,-1);
+}  
+for (var count=0; count<Max; count++) {
+  console.log(texto);
+  texto = texto + "a";
+}
 
 Exercici: fer contador que conti al reves i treure ho per consola
