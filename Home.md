@@ -1,6 +1,6 @@
 # M3: Desenvolupament de programari basat en tecnologies orientades a components
 
-###Variables
+### Variables
 La paraula reservada per variables es 'let' o 'var'.
 
 
