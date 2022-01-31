@@ -49,6 +49,7 @@ process.stdin.setEncoding('utf8');
 // Your code here!
 let frutas = ['a', 'b','c'];
 frutas.push('d');
+//frutas.pop(3);   //El pop elimina el valor de la tercera posició.
 
 console.log(frutas[3]);
 
@@ -58,3 +59,17 @@ for (let i=0 ; i<frutas.length ; i++){
     console.log(frutas[i]);
 }
 
+### Exercici: Separar parells i imparells
+// Your code here!
+let i;
+let nums = [6,5,8,9,54,4,5,6,7,12,5,34,34,5,6,7,8,9,4];
+let par = [], impar = [];
+let max = nums.length;
+
+for (i=0; i<max; i++) {
+    
+    if (nums[i]%2==0) par.push(nums[i]);
+    else impar.push(nums[i]);
+}
+console.log(par);
+console.log(impar);
