@@ -59,7 +59,7 @@ for (let i=0 ; i<frutas.length ; i++){
     console.log(frutas[i]);
 }
 
-### Exercici: Separar parells i imparells
+#### Exercici: Separar parells i imparells
 // Your code here!
 let i;
 let nums = [6,5,8,9,54,4,5,6,7,12,5,34,34,5,6,7,8,9,4];
