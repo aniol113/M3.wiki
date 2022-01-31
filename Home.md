@@ -1,5 +1,9 @@
 # M3: Desenvolupament de programari basat en tecnologies orientades a components
 
+###Variables
+La paraula reservada per variables es 'let' o 'var'.
+
+
 Exercici:
 var Max = 10;
 var par= 0, imp = 0;
@@ -38,3 +42,11 @@ for (var count=0; count<Max; count++) {
 }
 
 Exercici: fer contador que conti al reves i treure ho per consola
+
+###Arrays
+process.stdin.resume();
+process.stdin.setEncoding('utf8');
+// Your code here!
+let frutas = ['taronja', 'patata','platan'];
+console.log(frutas[1]);
+console.log(frutas);
