@@ -88,3 +88,22 @@ for (var i=0; i<max ; i++){
     else if (arr[i]<0) console.log(arr[i] +" es negatiu");
     else console.log(arr[i] +" es zero");
 }
+
+
+
+### Exercici: Semblant a l'anterior
+
+let arr = [3,-6,9,7,0,2,-1,5,6];
+let pos = [];
+let neg = [];
+let zer = [];
+let max = arr.length;
+
+for (var i=0; i<max ; i++){
+    if (arr[i]>0) pos.push(arr[i]);
+    else if (arr[i]<0) neg.push(arr[i]);
+    else zer.push(arr[i]);
+}
+console.log(pos);
+console.log(neg);
+console.log(zer);
