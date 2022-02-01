@@ -73,3 +73,18 @@ for (i=0; i<max; i++) {
 }
 console.log(par);
 console.log(impar);
+
+
+### Exercici: Dir si es positiu, negatiu o zero.
+process.stdin.resume();
+process.stdin.setEncoding('utf8');
+// Your code here!
+
+let arr = [3,-6,9,7,0,2,-1,5,6];
+let max = arr.length;
+
+for (var i=0; i<max ; i++){
+    if (arr[i]>0) console.log(arr[i] +" es positiu");
+    else if (arr[i]<0) console.log(arr[i] +" es negatiu");
+    else console.log(arr[i] +" es zero");
+}
