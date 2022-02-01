@@ -107,3 +107,23 @@ for (var i=0; i<max ; i++){
 console.log(pos);
 console.log(neg);
 console.log(zer);
+
+
+### Exercici: Descobrir si l'array esta ordenat
+process.stdin.resume();
+process.stdin.setEncoding('utf8');
+// Your code here!
+
+let arr1 = [3,4,5,9,10,12,13,50,60];
+let ordenat = 1;
+let max = arr1.length-1;
+
+for (var i=1; i<=max ; i++){
+    if (arr1[i-1] > arr1[i]){
+        ordenat = 0;
+        break;
+    }
+
+}
+if (ordenat) console.log("Esta ordenat");
+else console.log("Esta desordenat");
