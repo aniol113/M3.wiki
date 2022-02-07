@@ -156,3 +156,4 @@ function piramide(letra,veces){
 
 piramide("c",5);
 //text("c",5);
+
