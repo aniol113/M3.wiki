@@ -127,3 +127,8 @@ for (var i=1; i<=max ; i++){
 }
 if (ordenat) console.log("Esta ordenat");
 else console.log("Esta desordenat");
+
+### Serie de fibonacci
+Es comença un array de 2 posicions amb el 0 i l'1. I es van sumant i afegint les sumes a la tercera posició, quarta, etc. Es va ampliant l'array inicial de dos posicions.
+
+
