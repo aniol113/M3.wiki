@@ -139,3 +139,20 @@ function suma(a,b){
 
 var resultat = suma(3,5);
 console.log(resultat);
+
+### Exercici funcions:
+function text(letra,num){
+    var cadena="";
+    for (var i=0; i<num; i++){
+        cadena = cadena + letra;
+    }
+        console.log(cadena);
+}
+
+function piramide(letra,veces){
+    for (var j=veces; j>0; j--)
+    text(letra,j);
+}
+
+piramide("c",5);
+//text("c",5);
