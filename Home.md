@@ -132,4 +132,10 @@ else console.log("Esta desordenat");
 Es comença un array de 2 posicions amb el 0 i l'1. I es van sumant i afegint les sumes a la tercera posició, quarta, etc. Es va ampliant l'array inicial de dos posicions.
 
 ### Funcions en Javasrcipt
-function suma(a,b);
+function suma(a,b){
+  var total =a+b;
+  return total;
+}
+
+var resultat = suma(3,5);
+console.log(resultat);
