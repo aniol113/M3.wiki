@@ -161,11 +161,38 @@ piramide("c",5);
 //text("c",5);
 
 ### Calcul IVA
+
 function calcularIva(precio){
     return precio *1.21;
 }
 
-var precioTotal = calcularIva(100);
-console.log(precioTotal);
+function monedaPais(precio, pais){
+    if(pais =="Francia")
+        return precio + "€";
+    else if (pais=="USA")
+        return precio + "$";
+}
 
+var precioTotal = calcularIva(100);
+console.log (monedaPais (precioTotal , "Francia"));
+
+### Calcul nomina
+
+function calculNomina(horas){
+    //horas
+    var horasNormales = 160;
+    var horasExtra = horas - 160;
+    
+    //sueldo
+    var sueldoHoras = horasNormales * 10;
+    var sueldoExtra = horasExtra * 15;
+    
+    //calculo
+    var sueldoTotal = sueldoHoras + sueldoExtra;
+    
+    return sueldoTotal;
+}
+
+var nomina = calculNomina(168);
+console.log ("Nomina " + nomina + "€");
 
