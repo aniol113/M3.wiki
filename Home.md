@@ -196,3 +196,16 @@ function calculNomina(horas){
 var nomina = calculNomina(168);
 console.log ("Nomina " + nomina + "€");
 
+### Calcul propina
+function calcIva(precio){
+    return precio * 1.12;
+}
+
+function calcProp(precioTotal){
+    return precioTotal * 0.05;
+}
+
+var total = calcIva(100);
+var propina = calcProp(total);
+console.log(total);
+console.log(propina);
