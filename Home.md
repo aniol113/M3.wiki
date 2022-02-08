@@ -1,3 +1,6 @@
+https://web.tarragona.aplicatiuspin.cat/webServices/views/?idOferta=3837&v=ofertes%2FdetallOferta
+
+
 # M3: Desenvolupament de programari basat en tecnologies orientades a components
 
 ### Variables
@@ -156,4 +159,13 @@ function piramide(letra,veces){
 
 piramide("c",5);
 //text("c",5);
+
+### Calcul IVA
+function calcularIva(precio){
+    return precio *1.21;
+}
+
+var precioTotal = calcularIva(100);
+console.log(precioTotal);
+
 
