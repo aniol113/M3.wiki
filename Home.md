@@ -257,9 +257,9 @@ function sumMatriu(matriu){
 #### Crear matriu mentres la inicialitzem.
 
 function creaMatriu(){  //Crea matriu i inicialitza a zero.
-    var m=[];
+    var m=[];          //Al principi la matriu es només un array.
     for (i=0; i<4; i++) {
-        m[i]=[];    //Es crea un arrai en cada fila.
+        m[i]=[];    //Es crea un arrai nou en cada fila, i ens queda una matriu.
         for (j=0; j<4; j++){
             m[i][j] = 0;
         }
