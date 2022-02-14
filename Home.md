@@ -269,3 +269,45 @@ function creaMatriu(){  //Crea matriu i inicialitza a zero.
     var matriu = creaMatriu();
     console.table(matriu);
 
+#### Crear matriu i sumar files
+
+function generaNumRandom(){
+    var num = Math.random();
+    var num10 = num * 10 + 1;   // Arrodoneix i suma 1, per tenir un rang de 1-10 (i no de l'0 al 9)
+    var numRodo = Math.floor(num10);
+    return(numRodo);
+}
+
+function creaMatriu(){  
+    var m=[];
+    for (i=0; i<4; i++) {
+        m[i]=[];    //Es crea un arrai en cada fila.
+        for (j=0; j<4; j++){
+            if (j==3)
+            m[i][j] = 0;
+            else
+            m[i][j] = generaNumRandom();
+        }
+    }
+    return(m);
+}
+
+
+function sumaFiles(m){
+    var suma=0;
+    for (i=0; i<4; i++) {
+        for (j=0; j<4; j++){
+            if (j==3){
+            m[i][j] = suma; 
+            suma=0;
+            }
+            else
+            suma = suma + m[i][j];
+        }
+    }
+    return(suma);
+}
+
+    var matriu = creaMatriu();
+    sumaFiles(matriu);
+    console.table(matriu);
