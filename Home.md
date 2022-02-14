@@ -229,3 +229,27 @@ for (i=0; i<10; i++) {
 
 console.log(array);
 console.table(array);  //Una altra presentació de resultats
+
+### Aleatori dins un rang
+
+function numIntRandom(min=1,max=10){ //Per defecte (si no passem res, els paràmetres seran 1 i 10.
+    return Math.floor(Math.random()*(max-min+1))+min;
+}
+
+var numAleat = numIntRandom(7,45);
+console.log(numAleat);
+
+### Matrius
+
+var m = [[1,2,3],[4,5,6],[7,8,9]];
+
+function sumMatriu(matriu){
+    var suma=0;  //Sempre s'ha de definir el valor inicial, perque sino el compilador no sap si es un integer?
+    for (i=0; i<3; i++) {
+        for (j=0; j<3; j++){
+            suma = suma + matriu[i][j];
+        }
+    }
+    return suma;
+}
+    console.log(sumMatriu(m));
