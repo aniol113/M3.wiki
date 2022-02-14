@@ -209,3 +209,23 @@ var total = calcIva(100);
 var propina = calcProp(total);
 console.log(total);
 console.log(propina);
+
+
+### Array amb randoms
+
+function generaNumRandom(){
+    var num = Math.random();
+    var num10 = num * 10 + 1;   // Arrodoneix i suma 1, per tenir un rang de 1-10 (i no de l'0 al 9)
+    var numRodo = Math.floor(num10);
+    return(numRodo);
+}
+
+let array = [];
+
+for (i=0; i<10; i++) {
+    //array[i] = generaNumRandom();  //Hi ha dues formes d'omplir l'array, aquesta i la següent línia.
+    array.push(generaNumRandom());
+}
+
+console.log(array);
+console.table(array);  //Una altra presentació de resultats
