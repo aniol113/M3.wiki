@@ -253,3 +253,18 @@ function sumMatriu(matriu){
     return suma;
 }
     console.log(sumMatriu(m));
+
+#### Crear matriu mentres la inicialitzem.
+
+function creaMatriu(){  //Crea matriu i inicialitza a zero.
+    var m=[];
+    for (i=0; i<4; i++) {
+        m[i]=[];    //Es crea un arrai en cada fila.
+        for (j=0; j<4; j++){
+            m[i][j] = 0;
+        }
+    }
+    return(m);
+}
+    var matriu = creaMatriu();
+    console.table(matriu);
