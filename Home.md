@@ -144,7 +144,7 @@ var resultat = suma(3,5);
 console.log(resultat);
 
 ### Exercici funcions:
-function text(letra,num){
+function text(letra,num){    //Els paràmetres es poden inicialitzar a la definicio mateixa de la funció.
     var cadena="";
     for (var i=0; i<num; i++){
         cadena = cadena + letra;
@@ -268,3 +268,4 @@ function creaMatriu(){  //Crea matriu i inicialitza a zero.
 }
     var matriu = creaMatriu();
     console.table(matriu);
+
