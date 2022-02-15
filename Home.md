@@ -292,6 +292,7 @@ function creaMatriu(){
     return(m);
 }
 
+#### Versió millorada de l'anterior algoritme.
 
 function sumaFiles(m){
     var suma=0;
@@ -311,3 +312,7 @@ function sumaFiles(m){
     var matriu = creaMatriu();
     sumaFiles(matriu);
     console.table(matriu);
+
+            m[i][j] = suma; 
+            suma=0;
+
